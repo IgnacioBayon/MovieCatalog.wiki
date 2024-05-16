@@ -93,4 +93,23 @@ Finalmente, se puede hacer click en las películas de la página principal que r
 
 Para el desarrollo del proyecto se ha hecho uso de GitHub como herramienta de integración continua. El repo de GitHub está organizado por ramas siendo la rama “main” la rama principal. A partir de ahí sale la rama “develop” donde se pushea todo el código que esté listo para el funcionamiento. Finalmente de esta rama develop salen dos ramas más "frontend" y "backend" donde se trabajaba el código de las respectivas partes del proyecto.
 
-A medida que se iban añadiendo funcionalidades tanto al frontend como al backend, se actualizaba la rama develop para que tuviese las actualizaciones más recientes del proyecto. Utilizando esta metodología conseguimos organizar el trabajo de una mejor manera. Cabe destacar que el GitHub fue utilizado por prácticamente un usuario desde el cual se hacían todos los commits. Esto se debe a que utilizábamos una metodología de trabajo conjunta en la que todos participamos en todas las áreas del proyecto. Por esta razón, nos encontramos trabajando los 3 integrantes siempre
+A medida que se iban añadiendo funcionalidades tanto al frontend como al backend, se actualizaba la rama develop para que tuviese las actualizaciones más recientes del proyecto. Utilizando esta metodología conseguimos organizar el trabajo de una mejor manera. Cabe destacar que el GitHub fue utilizado por prácticamente un usuario desde el cual se hacían todos los commits. Esto se debe a que utilizábamos una metodología de trabajo conjunta en la que todos participamos en todas las áreas del proyecto. Por esta razón, nos encontramos trabajando los 3 integrantes siempre en el mismo ordenador por lo que los cambios al repositorio fueron mayormente realizados por un único usuario.
+
+### Dependencias Utilizadas
+
+Para la realización del proyecto no se han utilizado prácticamente librerías externas. Comenzamos utilizando la librería de React "Material UI". Sin embargo, después de encontrarnos con varios errores, decidimos no usar ninguna librería externa para definir el estilo de la página. Aun así, sí que hicimos uso de una librería para definir los botones con los cuales crear los ratings. Mediante el comando `npm install react-simple-star-rating` instalamos una librería para utilizar botones con forma de estrella que se irán rellenando o vaciando dependiendo de la posición del cursor respecto a las estrellas.
+
+Aparte de esta dependencia en el frontend, no hay ninguna dependencia más en el proyecto. El backend solamente utiliza librerías nativas de django por lo que no es necesaria ninguna instalación externa.
+
+## Repartición de tareas
+
+Debido a que el proyecto abarcaba todo el contenido de la asignatura, decidimos trabajar todos juntos a la vez para ser conscientes de todos los fallos que se iban realizando a medida que se desarrollaba el proyecto. Nos encargamos todos de todas las funcionalidades para tener claros todos los conceptos de la asignatura. Se optó por programar a través de video llamadas o presencialmente los tres siempre conectados.
+
+## Manual de uso
+
+Para crear películas habrá que hacerlo desde el backend con django. Para empezar a navegar por la página web hay que acceder a `http://localhost:5173/`. Ahí se tendrá acceso a todas las funcionalidades descritas. Para cualquier duda consultar la demo.
+
+## Resultado de cada iteración: demo (vídeo o pantallazo de lo conseguido)
+
+**DEMO**
+
