@@ -64,6 +64,8 @@ Además de todas las funcionalidades mencionadas, los usuarios una vez registrad
 Para realizar el servidor backend que atenderá a las consultas realizadas por el frontend utilizamos una arquitectura Django MTV (Modelo-Vista-Template). Mediante Django creamos los modelos necesarios para los Usuarios, Películas y Ratings. Estos modelos se almacenan en la base de datos del servidor como tablas y se usarán para posteriormente realizar consultas CRUD sobre esos datos.
 
 El modelo relacional de la base de datos es el siguiente:
+![foto1](https://github.com/IgnacioBayon/MovieCatalog/assets/96118921/1ec4b0bf-b6b7-4350-a06f-2e03444412d1)
+
 
 #### Esquema de los modelos Django
 
@@ -80,6 +82,7 @@ Se implementan tests para comprobar la correcta funcionalidad de todas estas vis
 ### Arquitectura Frontend
 
 El frontend ha sido desarrollado utilizando React, que permite crear una página web dinámica que trabaje con el servidor backend para traer al usuario las funcionalidades que desee. Este frontend de React tiene varios endpoints que dividen el esquema de la página para facilitar la navegación por esta. A continuación, se muestra un diagrama con el esquema de navegación de la página web:
+![foto2](https://github.com/IgnacioBayon/MovieCatalog/assets/96118921/06902e58-fea2-4cb3-b016-d3a6a7d569dd)
 
 #### Esquema de navegación del frontend
 
