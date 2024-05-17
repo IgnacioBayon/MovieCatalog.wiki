@@ -112,7 +112,7 @@ Debido a que el proyecto abarcaba todo el contenido de la asignatura, decidimos 
 
 Para crear películas habrá que hacerlo desde el backend con django. Para empezar a navegar por la página web hay que acceder a `http://localhost:5173/`. Ahí se tendrá acceso a todas las funcionalidades descritas. Para cualquier duda consultar la demo.
 
-## Resultado de cada iteración: demo (vídeo o pantallazo de lo conseguido)
+## Resultado de cada iteración: demo (vídeo)
 
 https://upcomillas-my.sharepoint.com/:v:/g/personal/202105547_alu_comillas_edu/EQUxsEb6vp5NtvbuYDaM7noBsirnrk_wig3UBM2GioseuQ?e=GqJQPt
 
