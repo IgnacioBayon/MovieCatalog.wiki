@@ -108,6 +108,22 @@ Aparte de esta dependencia en el frontend, no hay ninguna dependencia más en el
 
 Debido a que el proyecto abarcaba todo el contenido de la asignatura, decidimos trabajar todos juntos a la vez para ser conscientes de todos los fallos que se iban realizando a medida que se desarrollaba el proyecto. Nos encargamos todos de todas las funcionalidades para tener claros todos los conceptos de la asignatura. Se optó por programar a través de video llamadas o presencialmente los tres siempre conectados.
 
+## Manual de instalación
+
+Clonarse el repositorio con github: git clone https://github.com/IgnacioBayon/MovieCatalog.git
+
+Abrir dos terminales, una para frontend y otra para backend. 
+
+### Frontend
+Acceder a la carpeta movies-react que se encuentra en la carpeta del frontend.
+Ejecutar el comando npm install y npm install react-simple-star-rating.
+Lanzar npm run dev
+
+### Backend
+Desde la carpeta backend ejecutar los comando python manage.py migrate, python manage.py createsuperuser para crear un usuario administrador y por último python manage.py runserver
+
+
+
 ## Manual de uso
 
 Para crear películas habrá que hacerlo desde el backend con django. Para empezar a navegar por la página web hay que acceder a `http://localhost:5173/`. Ahí se tendrá acceso a todas las funcionalidades descritas. Para cualquier duda consultar la demo.
