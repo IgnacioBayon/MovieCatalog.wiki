@@ -110,17 +110,17 @@ Debido a que el proyecto abarcaba todo el contenido de la asignatura, decidimos 
 
 ## Manual de instalación
 
-Clonarse el repositorio con github: git clone https://github.com/IgnacioBayon/MovieCatalog.git
+Clonarse el repositorio con github: `git clone https://github.com/IgnacioBayon/MovieCatalog.git`
 
 Abrir dos terminales, una para frontend y otra para backend. 
 
 ### Frontend
 Acceder a la carpeta movies-react que se encuentra en la carpeta del frontend.
-Ejecutar el comando npm install y npm install react-simple-star-rating.
-Lanzar npm run dev
+Ejecutar el comando `npm install` y `npm install react-simple-star-rating`.
+Lanzar `npm run dev`
 
 ### Backend
-Desde la carpeta backend ejecutar los comando python manage.py migrate, python manage.py createsuperuser para crear un usuario administrador y por último python manage.py runserver
+Desde la carpeta backend ejecutar los comando `python manage.py migrate`, `python manage.py createsuperuser` para crear un usuario administrador y por último `python manage.py runserver`
 
 
 
